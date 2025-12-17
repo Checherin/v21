@@ -1,0 +1,228 @@
+/* ===================================
+   ABOUT - Страница "О нас"
+   =================================== */
+
+/* Общие стили для секций */
+.about {
+    padding: 0;
+}
+
+.about_section {
+    padding: 60px 0;
+}
+
+/* Чередующиеся фоны */
+.about_section_eee {
+    background-color: #efebe9;
+}
+
+.about_section_white {
+    background-color: #ffffff;
+}
+
+/* Контейнер */
+.about_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===================================
+   ЗАГОЛОВОК СТРАНИЦЫ
+   =================================== */
+
+.about_title {
+    font-size: 38px;
+    text-align: center;
+    color: #3e2723;
+    margin-bottom: 50px;
+}
+
+/* ===================================
+   МИССИЯ И ЦЕННОСТИ
+   =================================== */
+
+.about_mission h3 {
+    font-size: 28px;
+    color: #3e2723;
+    margin-bottom: 25px;
+}
+
+.about_text_block {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #5d4037;
+    margin-bottom: 25px;
+}
+
+.about_text_block b {
+    color: #3e2723;
+    font-weight: 600;
+}
+
+/* ===================================
+   ИСТОРИЯ КОМПАНИИ
+   =================================== */
+
+.about_history h3 {
+    font-size: 28px;
+    color: #3e2723;
+    margin-bottom: 25px;
+}
+
+/* ===================================
+   КОМАНДА
+   =================================== */
+
+.about_team h3 {
+    font-size: 28px;
+    color: #3e2723;
+    margin-bottom: 25px;
+}
+
+.about_team_voda_text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #5d4037;
+    margin-bottom: 40px;
+}
+
+/* Сетка карточек команды */
+.team_members {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Карточка члена команды */
+.team_member {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.team_member:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Фото члена команды */
+.team_member img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Имя */
+.team_member h4 {
+    font-size: 22px;
+    color: #3e2723;
+    margin-bottom: 10px;
+}
+
+/* Должность */
+.team_member_position {
+    font-size: 16px;
+    color: #8d6e63;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Описание */
+.team_member_description {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #5d4037;
+}
+
+/* ===================================
+   АДАПТИВНОСТЬ
+   =================================== */
+
+/* Планшеты */
+@media (max-width: 1024px) {
+    .team_members {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Средние экраны */
+@media (max-width: 768px) {
+    .about_section {
+        padding: 50px 0;
+    }
+
+    .about_title {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .about_mission h3,
+    .about_history h3,
+    .about_team h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .about_text_block,
+    .about_team_voda_text {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .team_members {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .team_member {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+/* Маленькие экраны */
+@media (max-width: 480px) {
+    .about_section {
+        padding: 40px 0;
+    }
+
+    .about_title {
+        font-size: 26px;
+    }
+
+    .about_mission h3,
+    .about_history h3,
+    .about_team h3 {
+        font-size: 22px;
+    }
+
+    .about_text_block,
+    .about_team_voda_text {
+        font-size: 15px;
+    }
+
+    .team_member {
+        padding: 25px;
+    }
+
+    .team_member img {
+        height: 220px;
+    }
+
+    .team_member h4 {
+        font-size: 20px;
+    }
+
+    .team_member_position {
+        font-size: 15px;
+    }
+
+    .team_member_description {
+        font-size: 14px;
+    }
+}

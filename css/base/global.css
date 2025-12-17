@@ -1,0 +1,245 @@
+/* глобальные стили (body, контейнеры, общие классы) *//* ===================================
+   GLOBAL - Глобальные стили
+   =================================== */
+
+/* Основные стили body */
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3e2723;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+}
+
+/* Контейнер для контента */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Широкий контейнер */
+.container_wide {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Узкий контейнер */
+.container_narrow {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===================================
+   ЗАГОЛОВКИ
+   =================================== */
+
+h1, h2, h3, h4, h5, h6 {
+    color: #3e2723;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 26px;
+}
+
+h4 {
+    font-size: 22px;
+}
+
+h5 {
+    font-size: 18px;
+}
+
+h6 {
+    font-size: 16px;
+}
+
+/* ===================================
+   ТЕКСТ
+   =================================== */
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+a {
+    color: #8d6e63;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #6d4c41;
+}
+
+strong, b {
+    font-weight: 600;
+    color: #3e2723;
+}
+
+/* ===================================
+   СЕКЦИИ
+   =================================== */
+
+/* Базовая секция */
+section {
+    padding: 50px 0;
+}
+
+/* Светлая секция */
+.section_light {
+    background-color: #ffffff;
+}
+
+/* Темная секция */
+.section_dark {
+    background-color: #efebe9;
+}
+
+/* ===================================
+   ОТСТУПЫ
+   =================================== */
+
+/* Отступы сверху */
+.mt_small { margin-top: 20px; }
+.mt_medium { margin-top: 40px; }
+.mt_large { margin-top: 60px; }
+
+/* Отступы снизу */
+.mb_small { margin-bottom: 20px; }
+.mb_medium { margin-bottom: 40px; }
+.mb_large { margin-bottom: 60px; }
+
+/* Отступы по бокам */
+.mx_small { margin-left: 20px; margin-right: 20px; }
+.mx_medium { margin-left: 40px; margin-right: 40px; }
+.mx_large { margin-left: 60px; margin-right: 60px; }
+
+/* Внутренние отступы */
+.p_small { padding: 20px; }
+.p_medium { padding: 40px; }
+.p_large { padding: 60px; }
+
+/* ===================================
+   ВЫРАВНИВАНИЕ ТЕКСТА
+   =================================== */
+
+.text_left { text-align: left; }
+.text_center { text-align: center; }
+.text_right { text-align: right; }
+
+/* ===================================
+   FLEX УТИЛИТЫ
+   =================================== */
+
+.flex {
+    display: flex;
+}
+
+.flex_center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex_between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flex_column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===================================
+   ИЗОБРАЖЕНИЯ
+   =================================== */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Округленное изображение */
+.img_rounded {
+    border-radius: 8px;
+}
+
+/* Круглое изображение */
+.img_circle {
+    border-radius: 50%;
+}
+
+/* ===================================
+   КАРТОЧКИ
+   =================================== */
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ===================================
+   АДАПТИВНОСТЬ
+   =================================== */
+
+/* Планшеты */
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+
+    h1 { font-size: 30px; }
+    h2 { font-size: 26px; }
+    h3 { font-size: 22px; }
+    h4 { font-size: 20px; }
+
+    section {
+        padding: 40px 0;
+    }
+
+    .container,
+    .container_wide,
+    .container_narrow {
+        padding: 0 15px;
+    }
+}
+
+/* Маленькие экраны */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 { font-size: 26px; }
+    h2 { font-size: 22px; }
+    h3 { font-size: 20px; }
+    h4 { font-size: 18px; }
+
+    section {
+        padding: 30px 0;
+    }
+}

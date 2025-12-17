@@ -1,0 +1,127 @@
+/* База шапочки */
+.header {
+    background: #53322b;
+    padding: 10px 0;
+}
+
+/* сама менюшка (и лого и кнопки стр) */
+.header_block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0px 20px;
+}
+
+/* кнопки слева, чтоб отделить их от кнопок для зареганых юзеров */
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.header_left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Лого */
+.logo {
+    font-size: 30px;
+    margin: 0px;
+}
+
+.logo a {
+    color: #f5f5f5;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.logo a:hover {
+    color: #ffd7ad;
+}
+
+/* Кнопки от "Главная" до "Контакты", то есть базовый список */
+.nav_spisok {
+    display: flex;
+    gap: 5px;
+}
+
+/* Кнопки навигации */
+.button_nav,
+.button_use {
+    padding: 15px 20px;
+    font-size: 16px;
+    color: #ffffff;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.button_nav:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffd7ad;
+}
+
+/* Активная кнопка */
+.button_use {
+    background-color: #773d31;
+    font-weight: 600;
+}
+
+.button_use:hover {
+    background-color: #9c8177; /* Не точно #ac9086 */
+}
+
+/* Правая часть с кнопками входа */
+.header_right {
+    display: flex;
+    gap: 12px; /* Чуть больше */
+}
+
+
+/* Адаптивность */
+
+@media (max-width: 800px) {
+    .header_block {
+        flex-direction: column;
+        gap: 22px;
+    }
+    
+    .header_left {
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .nav_spisok {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+    
+    .header_right {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Для телефонов */
+@media (max-width: 500px) {
+    .logo {
+        font-size: 25px;
+    }
+    
+    .button_nav,
+    .button_use {
+        font-size: 15px;
+        padding: 9px 16px;
+    }
+    
+    .header {
+        padding: 14px 0;
+    }
+}

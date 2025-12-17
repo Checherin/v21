@@ -1,0 +1,269 @@
+/* ===================================
+   CONTACTS - Страница контактов
+   =================================== */
+
+/* Основная секция */
+.contacts_section {
+    padding: 60px 0;
+    background-color: #efebe9;
+}
+
+.contacts_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ===================================
+   ЗАГОЛОВОК И ВВОДНЫЙ ТЕКСТ
+   =================================== */
+
+.contacts_title {
+    font-size: 38px;
+    text-align: center;
+    color: #3e2723;
+    margin-bottom: 30px;
+}
+
+.contacts_voda_text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #5d4037;
+    margin-bottom: 25px;
+}
+
+/* ===================================
+   БЛОКИ КОНТАКТОВ И ФОРМЫ
+   =================================== */
+
+.contacts_content {
+    display: flex;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+/* Блок контактной информации */
+.contact_information {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact_information_title {
+    font-size: 26px;
+    color: #3e2723;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact_information p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #5d4037;
+    margin-bottom: 12px;
+}
+
+.contact_information p b {
+    color: #3e2723;
+    font-weight: 600;
+}
+
+.contact_voda_text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #5d4037;
+    margin-top: 20px;
+}
+
+/* Блок формы */
+.contact_form {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container_form {
+    padding: 35px;
+}
+
+.contact_form_title {
+    font-size: 26px;
+    color: #3e2723;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact_voda_form {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #5d4037;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact_voda_form a {
+    color: #8d6e63;
+    font-weight: 600;
+}
+
+.contact_voda_form a:hover {
+    color: #6d4c41;
+    text-decoration: underline;
+}
+
+/* Кнопка в форме */
+.contact_form_button {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: #8d6e63;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: 600;
+    text-align: center;
+    width: 100%;
+}
+
+.contact_form_button:hover {
+    background-color: #a1887f;
+}
+
+/* ===================================
+   БЛОК С КАРТОЙ
+   =================================== */
+
+.contact_map {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+}
+
+.contact_map_title {
+    font-size: 26px;
+    color: #3e2723;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact_map_voda_text {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #5d4037;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact_map iframe {
+    border-radius: 10px;
+}
+
+/* ===================================
+   АДАПТИВНОСТЬ
+   =================================== */
+
+/* Средние экраны */
+@media (max-width: 768px) {
+    .contacts_section {
+        padding: 50px 0;
+    }
+
+    .contacts_title {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .contacts_voda_text {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .contacts_content {
+        flex-direction: column;
+        gap: 25px;
+        margin: 40px 0;
+    }
+
+    .contact_information,
+    .contact_form {
+        width: 100%;
+    }
+
+    .contact_information,
+    .container_form {
+        padding: 30px;
+    }
+
+    .contact_information_title,
+    .contact_form_title,
+    .contact_map_title {
+        font-size: 24px;
+        margin-bottom: 18px;
+    }
+
+    .contact_information p,
+    .contact_voda_form,
+    .contact_map_voda_text {
+        font-size: 15px;
+    }
+
+    .contact_form_button {
+        font-size: 16px;
+        padding: 13px 22px;
+    }
+
+    .contact_map {
+        padding: 30px;
+        margin-top: 35px;
+    }
+
+    .contact_map iframe {
+        height: 350px;
+    }
+}
+
+/* Маленькие экраны */
+@media (max-width: 480px) {
+    .contacts_section {
+        padding: 40px 0;
+    }
+
+    .contacts_title {
+        font-size: 26px;
+    }
+
+    .contacts_voda_text {
+        font-size: 15px;
+    }
+
+    .contact_information,
+    .container_form,
+    .contact_map {
+        padding: 25px;
+    }
+
+    .contact_information_title,
+    .contact_form_title,
+    .contact_map_title {
+        font-size: 22px;
+    }
+
+    .contact_information p,
+    .contact_voda_form,
+    .contact_map_voda_text {
+        font-size: 14px;
+    }
+
+    .contact_form_button {
+        font-size: 15px;
+    }
+
+    .contact_map iframe {
+        height: 300px;
+    }
+}

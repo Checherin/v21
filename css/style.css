@@ -1,0 +1,25 @@
+/* БАЗА */
+@import url('base/reset.css');
+@import url('base/global.css');
+
+/* КОМПОНЕНТЫ */
+@import url('comp/header.css');
+@import url('comp/footer.css');
+@import url('comp/buttons.css');
+@import url('comp/forms.css');
+
+/* ПОЛЬЗОВАТЕЛЬ */
+@import url('user/user_profile.css');
+@import url('user/user_form.css');
+@import url('user/user_table.css');
+
+/* АДМИН */
+@import url('admin/admin_table.css');
+@import url('admin/admin_layout.css');
+
+/* СТРАНИЦЫ */
+@import url('pages/index.css');
+@import url('pages/about.css');
+@import url('pages/gallery.css');
+@import url('pages/services.css');
+@import url('pages/contacts.css');

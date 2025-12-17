@@ -1,0 +1,35 @@
+/* у каждого браузера есть свои дефолт стили, поэтому стили в разных браузерах могут различаться, 
+потому нужно сделать эту чтоку reset.css, чтобы стили были одинаковыми для всех браузеров */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+input, textarea, select {
+    font-family: inherit;
+}

@@ -1,0 +1,26 @@
+/* база */
+@import url('base/reset.css');
+@import url('base/global.css');
+
+/* comp */
+@import url('comp/header.css');
+@import url('comp/footer.css');
+@import url('comp/cards.css');
+
+/* forms */
+@import url('forms/forms.css');
+
+/* pages */
+@import url('pages/index.css');
+@import url('pages/about.css');
+@import url('pages/gallery.css');
+@import url('pages/services.css');
+@import url('pages/contacts.css');
+@import url('pages/login.css');
+@import url('pages/register.css');
+@import url('pages/profile.css');
+@import url('pages/admin.css');
+
+/* tables */
+@import url('tables/tables.css');
+

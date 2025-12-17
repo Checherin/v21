@@ -1,0 +1,285 @@
+/* Общие стили для страницы услуг */
+.services_section {
+    padding: 50px 0;
+    background-color: #eee;
+}
+
+.services_container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Заголовок страницы */
+.services_title {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Вводный текст */
+.services_voda_text {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: left;
+    max-width: 1100px;
+    margin: 0 auto 25px auto;
+    color: #555;
+}
+
+/* Заголовок инструкции */
+.services_instruction_title {
+    font-size: 32px;
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* Список услуг */
+.services_list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 70px;
+    margin-top: 50px;
+}
+
+/* Карточка услуги */
+.service_card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 35px 25px;
+    text-align: center;
+    width: 300px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service_card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Иконка услуги */
+.service_icon {
+    width: 85px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Название услуги */
+.service_name {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 18px;
+}
+
+/* Описание услуги */
+.service_comment {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Блок с процессом заказа */
+.list_process {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 45px 50px;
+    margin-bottom: 40px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Заголовок процесса */
+.list_process_title {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Текст процесса */
+.process_voda_text {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: left;
+    max-width: 950px;
+    margin: 0 auto 30px auto;
+    color: #555;
+}
+
+/* Список шагов */
+.process_list {
+    padding-left: 30px;
+    margin: 0 auto 35px auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 900px;
+    text-align: left;
+}
+
+.process_list li {
+    margin-bottom: 20px;
+}
+
+.process_list li b {
+    color: #2c3e50;
+}
+
+/* Кнопка связи */
+.process_button_in_contact {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.contact_button {
+    background-color: #3498db;
+    color: #ffffff;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.contact_button:hover {
+    background-color: #2980b9;
+}
+
+/* Адаптивность */
+@media (max-width: 777px) {
+    .services_title {
+        font-size: 30px;
+    }
+
+    .services_voda_text {
+        font-size: 16px;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .services_instruction_title {
+        font-size: 26px;
+        margin-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .services_list {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-bottom: 50px;
+    }
+
+    .service_card {
+        width: 100%;
+        max-width: 400px;
+        padding: 30px 20px;
+    }
+
+    .service_name {
+        font-size: 22px;
+    }
+
+    .service_comment {
+        font-size: 15px;
+    }
+
+    .list_process {
+        padding: 35px 25px;
+        margin-bottom: 30px;
+    }
+
+    .list_process_title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    .process_voda_text {
+        font-size: 16px;
+        margin-bottom: 25px;
+        padding: 0 10px;
+    }
+
+    .process_list {
+        font-size: 16px;
+        padding-left: 25px;
+        margin-bottom: 25px;
+    }
+
+    .process_list li {
+        margin-bottom: 15px;
+    }
+
+    .contact_button {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .services_title {
+        font-size: 26px;
+    }
+
+    .services_voda_text {
+        font-size: 15px;
+    }
+
+    .services_instruction_title {
+        font-size: 22px;
+    }
+
+    .service_card {
+        padding: 25px 18px;
+    }
+
+    .service_icon {
+        width: 70px;
+    }
+
+    .service_name {
+        font-size: 20px;
+    }
+
+    .service_comment {
+        font-size: 14px;
+    }
+
+    .list_process {
+        padding: 30px 20px;
+    }
+
+    .list_process_title {
+        font-size: 22px;
+    }
+
+    .process_voda_text {
+        font-size: 15px;
+    }
+
+    .process_list {
+        font-size: 15px;
+        padding-left: 20px;
+    }
+
+    .contact_button {
+        font-size: 15px;
+        padding: 11px 22px;
+    }
+}

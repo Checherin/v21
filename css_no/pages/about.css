@@ -1,0 +1,175 @@
+/* Общие стили для секций страницы О нас */
+.about {
+    padding: 0;
+}
+
+.about_section {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.about_section_eee {
+    background-color: #eee;
+}
+
+.about_section_white {
+    background-color: #ffffff;
+}
+
+.about_title {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+.about_container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.about_mission {
+    margin-bottom: 20px;
+}
+
+/* Заголовки h3 */
+.about_history h3,
+.about_mission h3,
+.about_team h3 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    padding-left: 5px;
+    color: #2c3e50;
+}
+
+/* Текстовые блоки */
+.about_text_block {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    padding: 0 20px;
+    color: #333;
+}
+
+/* Текст для команды */
+.about_team_voda_text {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 0 20px 40px 20px;
+    color: #333;
+}
+
+/* Блок команды */
+.about_team {
+    margin-bottom: 30px;
+}
+
+/* Список членов команды */
+.team_members {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.team_member {
+    width: 300px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.team_member:hover {
+    transform: translateY(-5px);
+}
+
+/* Фото команды */
+.team_member img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    max-height: 250px;
+    object-fit: cover;
+}
+
+/* Имя члена команды */
+.team_member h4 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #2c3e50;
+}
+
+/* Должность */
+.team_member_position {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #3498db;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+/* Описание */
+.team_member_description {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Адаптивность */
+@media (max-width: 777px) {
+    .about_title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+
+    .about_history h3,
+    .about_mission h3,
+    .about_team h3 {
+        font-size: 24px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .about_text_block {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .about_team_voda_text {
+        font-size: 16px;
+        margin: 0 15px 30px 15px;
+    }
+
+    .team_members {
+        gap: 25px;
+    }
+
+    .team_member {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 400px) {
+    .about_title {
+        font-size: 24px;
+    }
+
+    .about_history h3,
+    .about_mission h3,
+    .about_team h3 {
+        font-size: 20px;
+    }
+
+    .about_text_block,
+    .about_team_voda_text {
+        font-size: 15px;
+    }
+}

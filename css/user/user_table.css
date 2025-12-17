@@ -1,0 +1,102 @@
+/* ===================================
+   USER TABLE - Таблица заявок пользователя
+   =================================== */
+
+/* Заголовок таблицы */
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.flex h2 {
+    font-size: 32px;
+    color: #3e2723;
+    margin-bottom: 30px;
+}
+
+/* Таблица */
+table {
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+/* Заголовок таблицы */
+thead {
+    background-color: #4e342e;
+}
+
+th {
+    padding: 15px 12px;
+    text-align: left;
+    font-size: 15px;
+    font-weight: 600;
+    color: #f5f5f5;
+}
+
+/* Строки таблицы */
+tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+td {
+    padding: 15px 12px;
+    font-size: 14px;
+    color: #5d4037;
+}
+
+/* Сообщение "Нет заявок" */
+.requests_section p {
+    text-align: center;
+    font-size: 17px;
+    color: #5d4037;
+    padding: 40px 20px;
+}
+
+/* ===================================
+   АДАПТИВНОСТЬ
+   =================================== */
+
+@media (max-width: 768px) {
+    .flex h2 {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+}
+
+/* Горизонтальный скролл на маленьких экранах */
+@media (max-width: 600px) {
+    .flex {
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    table {
+        min-width: 700px;
+    }
+
+    .requests_section p {
+        font-size: 15px;
+        padding: 30px 15px;
+    }
+}

@@ -1,0 +1,29 @@
+css/
+    base/
+        reset.css           // сброс стилей браузера
+        global.css          // глобальные стили (body, контейнеры, общие классы)
+        
+    comp/
+        header.css          // шапка сайта с навигацией
+        footer.css          // подвал сайта
+        buttons.css         // все кнопки сайта
+        forms.css           // общие стили форм (авторизация, регистрация)
+        
+    user/
+        user_profile.css    // страница профиля пользователя
+        user_mini_block.css // мини-блок с информацией о пользователе
+        user_form.css       // форма создания заявок
+        user_table.css      // таблица заявок пользователя
+        
+    admin/
+        admin_table.css     // таблица заявок в админке
+        admin_layout.css    // общий layout админ-панели
+        
+    pages/
+        index.css           // главная страница
+        about.css           // страница О нас
+        gallery.css         // страница галереи
+        services.css        // страница услуг
+        contacts.css        // страница контактов
+        
+    style.css               // главный файл с импортами

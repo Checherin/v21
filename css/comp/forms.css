@@ -1,0 +1,179 @@
+/* ===================================
+   FORMS - Формы авторизации и регистрации
+   =================================== */
+
+/* Контейнер формы */
+.auth-block {
+    max-width: 450px;
+    margin: 80px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.auth-block h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #3e2723;
+    margin-bottom: 30px;
+}
+
+/* Группа полей формы */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #3e2723;
+    font-size: 16px;
+}
+
+/* Поля ввода */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d7ccc8;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #f5f5f5;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus {
+    outline: none;
+    border-color: #8d6e63;
+    background-color: #ffffff;
+}
+
+/* Чекбокс */
+.form-group input[type="checkbox"] {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-group label {
+    cursor: pointer;
+}
+
+/* Кнопка отправки формы */
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background-color: #8d6e63;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #a1887f;
+}
+
+/* Сообщения об ошибках */
+.error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border-left: 4px solid #c62828;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Сообщения об успехе */
+.success {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border-left: 4px solid #2e7d32;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Текст внизу формы */
+.auth-block p {
+    text-align: center;
+    margin-top: 25px;
+    color: #5d4037;
+    font-size: 15px;
+}
+
+.auth-block p a {
+    color: #8d6e63;
+    font-weight: 600;
+}
+
+.auth-block p a:hover {
+    color: #6d4c41;
+    text-decoration: underline;
+}
+
+/* ===================================
+   АДАПТИВНОСТЬ
+   =================================== */
+
+@media (max-width: 768px) {
+    .auth-block {
+        margin: 60px auto;
+        padding: 35px 30px;
+    }
+
+    .auth-block h1 {
+        font-size: 28px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="password"] {
+        padding: 11px 14px;
+        font-size: 15px;
+    }
+
+    button[type="submit"] {
+        padding: 13px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-block {
+        margin: 40px 15px;
+        padding: 30px 25px;
+    }
+
+    .auth-block h1 {
+        font-size: 26px;
+    }
+
+    .form-group label {
+        font-size: 15px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="password"] {
+        padding: 10px 13px;
+        font-size: 14px;
+    }
+
+    button[type="submit"] {
+        padding: 12px;
+        font-size: 15px;
+    }
+}

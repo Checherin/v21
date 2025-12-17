@@ -1,0 +1,151 @@
+/* Общие стили для галереи */
+.gallery_section {
+    padding: 50px 0;
+    width: 100%;
+}
+
+.gallery_voda_section {
+    background-color: #eee;
+}
+
+.gallery_images_section {
+    background-color: #ffffff;
+    padding: 40px 20px 60px;
+}
+
+.gallery_page_container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Заголовок страницы */
+.gallery_page_title {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Вводный текст */
+.gallery_page_voda_text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    text-align: left;
+    max-width: 1000px;
+    margin: 0 auto 25px auto;
+}
+
+/* Заголовок секции с фото */
+.gallery_images_title {
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* Сетка фотографий */
+.gallery_page_list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Карточка с фото */
+.gallery_page_card {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+.gallery_page_card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Изображение */
+.gallery_page_card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Описание фото */
+.gallery_page_comment {
+    padding: 15px;
+    color: #333;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Адаптивность */
+@media (max-width: 1000px) {
+    .gallery_page_list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 777px) {
+    .gallery_page_title {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .gallery_page_voda_text {
+        font-size: 16px;
+        margin-bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .gallery_images_title {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    .gallery_page_list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .gallery_page_card img {
+        height: 220px;
+    }
+
+    .gallery_page_comment {
+        font-size: 15px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery_page_list {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery_page_card {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 400px) {
+    .gallery_page_title {
+        font-size: 26px;
+    }
+
+    .gallery_images_title {
+        font-size: 22px;
+    }
+
+    .gallery_page_voda_text {
+        font-size: 15px;
+    }
+}
